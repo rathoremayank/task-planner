@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="75-Day DevOps/Cloud Learning Plan Tracker">
+    <title>Learning Plan Tracker | DevOps Journey</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/themes.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>📚 DevOps Learning Plan</h1>
+                </div>
+                <nav class="nav">
+                    <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+                    <button class="nav-btn" data-page="routine">Daily Routine</button>
+                    <button class="nav-btn" data-page="gantt">Timeline</button>
+                    <button class="nav-btn" data-page="calendar">Calendar</button>
+                    <button class="nav-btn" data-page="analytics">Analytics</button>
+                </nav>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Dashboard Page -->
+        <section id="dashboard" class="page active">
+            <div class="container">
+                <div class="hero">
+                    <h2>75-Day Learning Journey</h2>
+                    <p class="date-range">February 16 - May 1, 2026</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="overallProgress"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Day 1 of 75</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📖</div>
+                        <div class="stat-value" id="totalTopics">0</div>
+                        <div class="stat-label">Total Topics</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">✅</div>
+                        <div class="stat-value" id="completedTopics">0</div>
+                        <div class="stat-label">Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-value" id="weeksCompleted">0</div>
+                        <div class="stat-label">Weeks Done</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-value" id="studyHours">0</div>
+                        <div class="stat-label">Study Hours/Week</div>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <h3>Quick Actions</h3>
+                    <div class="action-cards">
+                        <button class="action-card" data-goto="routine">
+                            <div class="action-icon">📋</div>
+                            <h4>View Routine</h4>
+                            <p>Check today's schedule</p>
+                        </button>
+                        <button class="action-card" data-goto="gantt">
+                            <div class="action-icon">📊</div>
+                            <h4>Timeline</h4>
+                            <p>See learning roadmap</p>
+                        </button>
+                        <button class="action-card" data-goto="topics">
+                            <div class="action-icon">📚</div>
+                            <h4>Topics</h4>
+                            <p>Explore modules</p>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="current-focus">
+                    <h3>Current Focus</h3>
+                    <div id="currentModules" class="module-list"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Routine Page -->
+        <section id="routine" class="page">
+            <div class="container">
+                <h2>Daily Routine</h2>
+                
+                <div class="routine-tabs">
+                    <button class="tab-btn active" data-routine="monday_tuesday">Mon-Tue (Office)</button>
+                    <button class="tab-btn" data-routine="wednesday_thursday_friday">Wed-Thu-Fri (Study)</button>
+                    <button class="tab-btn" data-routine="saturday_sunday">Sat-Sun (Weekend)</button>
+                </div>
+
+                <div class="routine-content">
+                    <div id="routineTimeline" class="timeline"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gantt Chart Page -->
+        <section id="gantt" class="page">
+            <div class="container">
+                <h2>Learning Timeline</h2>
+                
+                <div class="gantt-controls">
+                    <div class="legend">
+                        <span class="legend-item"><span class="legend-color topic1"></span>Topic 1 (DevOps)</span>
+                        <span class="legend-item"><span class="legend-color topic2"></span>Topic 2 (Cloud)</span>
+                    </div>
+                </div>
+
+                <div id="ganttChart" class="gantt-container"></div>
+            </div>
+        </section>
+
+        <!-- Calendar Page -->
+        <section id="calendar" class="page">
+            <div class="container">
+                <h2>Calendar View</h2>
+                
+                <div class="calendar-controls">
+                    <button id="prevMonth" class="calendar-nav-btn">← Prev</button>
+                    <h3 id="currentMonth">February 2026</h3>
+                    <button id="nextMonth" class="calendar-nav-btn">Next →</button>
+                </div>
+
+                <div id="calendarGrid" class="calendar-grid"></div>
+            </div>
+        </section>
+
+        <!-- Analytics Page -->
+        <section id="analytics" class="page">
+            <div class="container">
+                <h2>Analytics Dashboard</h2>
+                
+                <div class="charts-grid">
+                    <div class="chart-card">
+                        <h3>Study Hours by Week</h3>
+                        <canvas id="weeklyHoursChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <h3>Time Distribution</h3>
+                        <canvas id="timeDistributionChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <h3>Module Progress</h3>
+                        <canvas id="moduleProgressChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <h3>Completion Status</h3>
+                        <div id="completionStats" class="completion-stats"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Topics Page -->
+        <section id="topics" class="page">
+            <div class="container">
+                <h2>Learning Topics</h2>
+                
+                <div class="topics-controls">
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="topic1">Topic 1</button>
+                        <button class="filter-btn" data-filter="topic2">Topic 2</button>
+                    </div>
+                    <input type="text" id="topicSearch" placeholder="Search topics..." class="search-input">
+                </div>
+
+                <div id="topicsList" class="topics-grid"></div>
+            </div>
+        </section>
+
+        <!-- Study Log Page -->
+        <section id="studylog" class="page">
+            <div class="container">
+                <div class="studylog-header">
+                    <h2>Study Log</h2>
+                    <button id="addLogBtn" class="btn-primary">+ Add Entry</button>
+                </div>
+
+                <div class="studylog-stats">
+                    <div class="log-stat-card">
+                        <div class="log-stat-value" id="totalEntries">0</div>
+                        <div class="log-stat-label">Total Entries</div>
+                    </div>
+                    <div class="log-stat-card">
+                        <div class="log-stat-value" id="totalHoursLogged">0</div>
+                        <div class="log-stat-label">Hours Logged</div>
+                    </div>
+                    <div class="log-stat-card">
+                        <div class="log-stat-value" id="currentStreak">0</div>
+                        <div class="log-stat-label">Day Streak</div>
+                    </div>
+                </div>
+
+                <div class="studylog-filters">
+                    <button class="log-filter-btn active" data-filter="all">All</button>
+                    <button class="log-filter-btn" data-filter="today">Today</button>
+                    <button class="log-filter-btn" data-filter="week">This Week</button>
+                    <button class="log-filter-btn" data-filter="month">This Month</button>
+                </div>
+
+                <div id="studyLogEntries" class="studylog-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Study Log Modal -->
+    <div id="logModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add Study Entry</h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <form id="logForm" class="log-form">
+                <div class="form-group">
+                    <label for="logDate">Date</label>
+                    <input type="date" id="logDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="logTopic">Topic/Module</label>
+                    <select id="logTopic" required>
+                        <option value="">Select a module...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="logHours">Hours Studied</label>
+                    <input type="number" id="logHours" min="0.5" max="24" step="0.5" placeholder="e.g., 2.5" required>
+                </div>
+                <div class="form-group">
+                    <label for="logNotes">Notes (Optional)</label>
+                    <textarea id="logNotes" rows="4" placeholder="What did you learn? Any challenges?"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelLog">Cancel</button>
+                    <button type="submit" class="btn-primary">Save Entry</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Learning Plan Tracker | Built for DevOps Excellence</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

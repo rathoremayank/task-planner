@@ -1,0 +1,158 @@
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-primary: #111827;
+    --bg-secondary: #1f2937;
+    --bg-tertiary: #374151;
+    --text-primary: #f9fafb;
+    --text-secondary: #9ca3af;
+    --border: #374151;
+    
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] .header {
+    background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .stat-card,
+[data-theme="dark"] .action-card,
+[data-theme="dark"] .timeline-item,
+[data-theme="dark"] .gantt-container,
+[data-theme="dark"] .calendar-grid,
+[data-theme="dark"] .chart-card,
+[data-theme="dark"] .topic-card {
+    background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .calendar-day,
+[data-theme="dark"] .stat-row {
+    background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .gantt-timeline {
+    background: var(--bg-primary);
+}
+
+
+
+/* Theme Transition */
+body,
+.header,
+.stat-card,
+.action-card,
+.timeline-item,
+.gantt-container,
+.calendar-grid,
+.calendar-day,
+.chart-card,
+.topic-card {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Print Styles */
+@media print {
+    .header,
+    .theme-toggle,
+    .nav,
+    .footer,
+    .action-cards,
+    .gantt-controls,
+    .calendar-controls,
+    .topics-controls {
+        display: none !important;
+    }
+    
+    .page {
+        display: block !important;
+        page-break-after: always;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .timeline-item,
+    .calendar-day,
+    .topic-card {
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+}
+
+/* Accessibility Focus Styles */
+*:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --border: #000000;
+    }
+    
+    [data-theme="dark"] {
+        --border: #ffffff;
+    }
+    
+    .timeline-item,
+    .calendar-day,
+    .topic-card,
+    .stat-card {
+        border-width: 2px;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+}
+
+/* Selection */
+::selection {
+    background: var(--primary);
+    color: white;
+}
+
+/* Light Theme (Default) - Explicit */
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f9fafb;
+    --bg-tertiary: #f3f4f6;
+    --text-primary: #111827;
+    --text-secondary: #6b7280;
+    --border: #e5e7eb;
+}

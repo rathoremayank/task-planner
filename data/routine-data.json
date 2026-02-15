@@ -1,0 +1,230 @@
+{
+  "weekdays": {
+    "monday_tuesday": {
+      "days": ["Monday", "Tuesday"],
+      "schedule": [
+        {
+          "time": "5:30",
+          "activity": "Wake Up",
+          "notes": "Consistent anchor"
+        },
+        {
+          "time": "5:45 - 6:15",
+          "duration": "30min",
+          "activity": "Travel to Gym",
+          "notes": "Passive learning"
+        },
+        {
+          "time": "6:15 - 7:15",
+          "duration": "1hr",
+          "activity": "Workout",
+          "notes": "High energy window"
+        },
+        {
+          "time": "7:15 - 7:45",
+          "duration": "30min",
+          "activity": "Travel Back",
+          "notes": "Recovery"
+        },
+        {
+          "time": "7:45 - 8:45",
+          "duration": "1hr",
+          "activity": "Breakfast",
+          "notes": "Proper fueling"
+        },
+        {
+          "time": "8:45 - 10:45",
+          "duration": "2hrs",
+          "activity": "Study Session 1",
+          "notes": "Deep technical work"
+        },
+        {
+          "time": "10:45 - 11:00",
+          "duration": "15min",
+          "activity": "Travel to Office",
+          "notes": "Buffer"
+        },
+        {
+          "time": "11:00 - 1:00",
+          "duration": "2hrs",
+          "activity": "Office Work",
+          "notes": "Focus window"
+        },
+        {
+          "time": "1:00 - 2:00",
+          "duration": "1hr",
+          "activity": "Lunch",
+          "notes": "Full break"
+        },
+        {
+          "time": "2:00 - 5:30",
+          "duration": "3.5hrs",
+          "activity": "Office Work",
+          "notes": "Close loops"
+        },
+        {
+          "time": "5:30 - 6:00",
+          "duration": "30min",
+          "activity": "Travel Home",
+          "notes": "Reset"
+        },
+        {
+          "time": "6:00 - 8:30",
+          "duration": "2.5hrs",
+          "activity": "Study Session 2",
+          "notes": "Coding / Labs"
+        },
+        {
+          "time": "8:30 - 9:30",
+          "duration": "1hr",
+          "activity": "Family Time",
+          "notes": "Fixed anchor"
+        },
+        {
+          "time": "9:30 - 10:30",
+          "duration": "1hr",
+          "activity": "Dinner",
+          "notes": "Relaxed"
+        },
+        {
+          "time": "10:30",
+          "activity": "Sleep",
+          "notes": "Non-negotiable"
+        }
+      ]
+    },
+    "wednesday_thursday_friday": {
+      "days": ["Wednesday", "Thursday", "Friday"],
+      "schedule": [
+        {
+          "time": "5:30",
+          "activity": "Wake Up"
+        },
+        {
+          "time": "5:45 - 6:15",
+          "duration": "30min",
+          "activity": "Travel to Gym"
+        },
+        {
+          "time": "6:15 - 7:15",
+          "duration": "1hr",
+          "activity": "Workout"
+        },
+        {
+          "time": "7:15 - 7:45",
+          "duration": "30min",
+          "activity": "Travel Back"
+        },
+        {
+          "time": "7:45 - 8:45",
+          "duration": "1hr",
+          "activity": "Breakfast"
+        },
+        {
+          "time": "9:00 - 11:00",
+          "duration": "2hrs",
+          "activity": "Study Session 1"
+        },
+        {
+          "time": "11:00 - 11:30",
+          "duration": "30min",
+          "activity": "Break"
+        },
+        {
+          "time": "11:30 - 2:00",
+          "duration": "2.5hrs",
+          "activity": "Study Session 2"
+        },
+        {
+          "time": "2:00 - 3:00",
+          "duration": "1hr",
+          "activity": "Lunch"
+        },
+        {
+          "time": "3:00 - 5:30",
+          "duration": "2.5hrs",
+          "activity": "Study Session 3"
+        },
+        {
+          "time": "5:30 - 7:00",
+          "duration": "1.5hrs",
+          "activity": "Rest / Walk / Applications"
+        },
+        {
+          "time": "8:00 - 9:00",
+          "duration": "1hr",
+          "activity": "Dinner"
+        },
+        {
+          "time": "9:00 - 9:30",
+          "duration": "30min",
+          "activity": "Buffer"
+        },
+        {
+          "time": "9:30 - 10:30",
+          "duration": "1hr",
+          "activity": "Light Review"
+        },
+        {
+          "time": "10:30",
+          "activity": "Sleep"
+        }
+      ]
+    }
+  },
+  "weekend": {
+    "saturday_sunday": {
+      "days": ["Saturday", "Sunday"],
+      "schedule": [
+        {
+          "time": "6:00",
+          "activity": "Wake Up"
+        },
+        {
+          "time": "6:30 - 7:30",
+          "duration": "1hr",
+          "activity": "Breakfast"
+        },
+        {
+          "time": "7:30 - 9:30",
+          "duration": "2hrs",
+          "activity": "Study Session 1"
+        },
+        {
+          "time": "10:00 - 12:30",
+          "duration": "2.5hrs",
+          "activity": "Study Session 2"
+        },
+        {
+          "time": "1:00 - 2:00",
+          "duration": "1hr",
+          "activity": "Lunch"
+        },
+        {
+          "time": "2:30 - 5:00",
+          "duration": "2.5hrs",
+          "activity": "Study Session 3"
+        },
+        {
+          "time": "5:00 - 7:00",
+          "duration": "2hrs",
+          "activity": "Social / Recovery"
+        },
+        {
+          "time": "8:00 - 9:00",
+          "duration": "1hr",
+          "activity": "Dinner"
+        },
+        {
+          "time": "9:00 - 9:30",
+          "duration": "30min",
+          "activity": "Family Extension"
+        },
+        {
+          "time": "10:30",
+          "activity": "Sleep"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "timeline": {
+    "startDate": "2026-02-16",
+    "endDate": "2026-05-01",
+    "totalDays": 75,
+    "totalWeeks": 11
+  },
+  "topics": {
+    "topic1": {
+      "name": "Topic 1",
+      "modules": [
+        {
+          "name": "LINUX ADMINISTRATION",
+          "startDay": 1,
+          "endDay": 5,
+          "startDate": "2026-02-16",
+          "endDate": "2026-02-20",
+          "week": 1,
+          "duration": "5 days"
+        },
+        {
+          "name": "PYTHON PROGRAMMING",
+          "startDay": 6,
+          "endDay": 14,
+          "startDate": "2026-02-21",
+          "endDate": "2026-03-01",
+          "week": 2,
+          "duration": "9 days"
+        },
+        {
+          "name": "DOCKER",
+          "startDay": 15,
+          "endDay": 21,
+          "startDate": "2026-03-02",
+          "endDate": "2026-03-08",
+          "week": 3,
+          "duration": "7 days"
+        },
+        {
+          "name": "KUBERNETES BASICS",
+          "startDay": 22,
+          "endDay": 28,
+          "startDate": "2026-03-09",
+          "endDate": "2026-03-15",
+          "week": 4,
+          "duration": "7 days"
+        },
+        {
+          "name": "KUBERNETES ADVANCED",
+          "startDay": 29,
+          "endDay": 35,
+          "startDate": "2026-03-16",
+          "endDate": "2026-03-22",
+          "week": 5,
+          "duration": "7 days"
+        },
+        {
+          "name": "OBSERVABILITY + CONTINUOUS LOGGING",
+          "startDay": 36,
+          "endDay": 44,
+          "startDate": "2026-03-23",
+          "endDate": "2026-03-31",
+          "week": 6,
+          "duration": "9 days"
+        },
+        {
+          "name": "GenAI LLM UseCases",
+          "startDay": 45,
+          "endDay": 53,
+          "startDate": "2026-04-01",
+          "endDate": "2026-04-09",
+          "week": 7,
+          "duration": "9 days"
+        },
+        {
+          "name": "MLOps, FinOps",
+          "startDay": 54,
+          "endDay": 75,
+          "startDate": "2026-04-10",
+          "endDate": "2026-05-01",
+          "weeks": [8, 9, 10, 11],
+          "duration": "22 days"
+        }
+      ]
+    },
+    "topic2": {
+      "name": "Topic 2",
+      "modules": [
+        {
+          "name": "AWS",
+          "startDay": 1,
+          "endDay": 8,
+          "startDate": "2026-02-16",
+          "endDate": "2026-02-23",
+          "weeks": [1, 2],
+          "duration": "8 days"
+        },
+        {
+          "name": "IAAC (Terraform + Ansible)",
+          "startDay": 9,
+          "endDay": 21,
+          "startDate": "2026-02-24",
+          "endDate": "2026-03-08",
+          "weeks": [2, 3],
+          "duration": "13 days"
+        },
+        {
+          "name": "CI/CD (Jenkins, GitOps)",
+          "startDay": 22,
+          "endDay": 35,
+          "startDate": "2026-03-09",
+          "endDate": "2026-03-22",
+          "weeks": [4, 5],
+          "duration": "14 days"
+        },
+        {
+          "name": "DevSecOps",
+          "startDay": 36,
+          "endDay": 42,
+          "startDate": "2026-03-23",
+          "endDate": "2026-03-29",
+          "week": 6,
+          "duration": "7 days"
+        },
+        {
+          "name": "Git Commands",
+          "startDay": 43,
+          "endDay": 47,
+          "startDate": "2026-03-30",
+          "endDate": "2026-04-03",
+          "week": 7,
+          "duration": "5 days"
+        },
+        {
+          "name": "Cloud Comparisons (AWS vs Azure, AWS vs GCP)",
+          "startDay": 48,
+          "endDay": 60,
+          "startDate": "2026-04-04",
+          "endDate": "2026-04-16",
+          "weeks": [7, 8, 9],
+          "duration": "13 days"
+        },
+        {
+          "name": "SRE Reliability",
+          "startDay": 61,
+          "endDay": 75,
+          "startDate": "2026-04-17",
+          "endDate": "2026-05-01",
+          "weeks": [9, 10, 11],
+          "duration": "15 days"
+        }
+      ]
+    }
+  },
+  "weekBreakdown": [
+    {
+      "week": 1,
+      "startDate": "2026-02-16",
+      "endDate": "2026-02-22",
+      "days": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "week": 2,
+      "startDate": "2026-02-23",
+      "endDate": "2026-03-01",
+      "days": [8, 9, 10, 11, 12, 13, 14]
+    },
+    {
+      "week": 3,
+      "startDate": "2026-03-02",
+      "endDate": "2026-03-08",
+      "days": [15, 16, 17, 18, 19, 20, 21]
+    },
+    {
+      "week": 4,
+      "startDate": "2026-03-09",
+      "endDate": "2026-03-15",
+      "days": [22, 23, 24, 25, 26, 27, 28]
+    },
+    {
+      "week": 5,
+      "startDate": "2026-03-16",
+      "endDate": "2026-03-22",
+      "days": [29, 30, 31, 32, 33, 34, 35]
+    },
+    {
+      "week": 6,
+      "startDate": "2026-03-23",
+      "endDate": "2026-03-29",
+      "days": [36, 37, 38, 39, 40, 41, 42]
+    },
+    {
+      "week": 7,
+      "startDate": "2026-03-30",
+      "endDate": "2026-04-05",
+      "days": [43, 44, 45, 46, 47, 48, 49]
+    },
+    {
+      "week": 8,
+      "startDate": "2026-04-06",
+      "endDate": "2026-04-12",
+      "days": [50, 51, 52, 53, 54, 55, 56]
+    },
+    {
+      "week": 9,
+      "startDate": "2026-04-13",
+      "endDate": "2026-04-19",
+      "days": [57, 58, 59, 60, 61, 62, 63]
+    },
+    {
+      "week": 10,
+      "startDate": "2026-04-20",
+      "endDate": "2026-04-26",
+      "days": [64, 65, 66, 67, 68, 69, 70]
+    },
+    {
+      "week": 11,
+      "startDate": "2026-04-27",
+      "endDate": "2026-05-01",
+      "days": [71, 72, 73, 74, 75]
+    }
+  ]
+}
